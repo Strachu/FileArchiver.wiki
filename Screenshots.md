@@ -20,5 +20,5 @@ Integration with File Explorer's context menu.
 
 <p align="center">
 <img src="Screenshots/New archive.png"/><br/>
-A dialog window for creation of a new archive.
+A dialog box for creation of a new archive.
 </p>
